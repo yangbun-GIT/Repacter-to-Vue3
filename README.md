@@ -76,10 +76,13 @@
 
 ### 변경 요약
 
-* Vue 2의 Options API 방식(data, methods, computed 등)을 Vue 3의 표준 `setup()` 함수 방식으로 전환함.
+* Vue 2의 Options API (`data`, `methods`, `computed` 등)를 Vue 3의 `<script setup>` 구문으로 마이그레이션함.
+* `props` 옵션을 `defineProps()` 매크로로 변경함.
 * `data` 속성을 `ref()`로 변경함.
-* `computed`, `methods`, `watch` 및 라이프사이클 훅을 `setup()` 함수 내에서 Composition API 함수(`computed()`, `watch()`, `on...()`)로 대체함.
-* `setup()`이 템플릿에서 사용할 변수와 함수를 `return` 하도록 수정함.
+* `computed` 옵션을 `computed()` 함수로 변경함.
+* `methods` 옵션을 `const` 선언 함수로 변경함.
+* `watch` 옵션을 `watch()` 함수로 변경함.
+* 라이프사이클 훅을 `on...()` 함수로 대체함.
   ![E-07 스크린샷](./src/assets/E-07.png)
 
 ## 8. `E-08-composition-api.vue`
